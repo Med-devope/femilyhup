@@ -4,3 +4,5 @@ chicken
 egges
 orange juis
 coffee
+pears
+cheryse
